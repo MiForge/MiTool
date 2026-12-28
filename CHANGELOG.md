@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.6.3
+- Updated dependencies: `miunlock >= 1.7.6`, `miasst >= 1.5.3`.
+- Replaced `miapply` with `micommunity >= 1.6.0`.
+- Mi Community now opens `micommunity`, where users can choose `miapply` or `mibeta`.
+
 ## 1.6.2
 - Bump dependencies to latest:
   - miunlock >= 1.7.5
