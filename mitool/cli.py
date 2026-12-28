@@ -4,7 +4,7 @@ from rich.console import Console
 
 from mitool import deps
 
-VERSION = "1.6.0"
+VERSION = "1.6.3"
 
 console = Console()
 
@@ -18,7 +18,7 @@ TOOLS = {
     "2": ("Flash Fastboot ROM.tgz", "miflash"),
     "3": ("Mi Assistant", "miasst"),
     "4": ("Firmware Content Extractor", "fcetool"),
-    "5": ("Apply Unlock Permission", "miapply"),
+    "5": ("Mi Community", "micommunity"),
 }
 
 
