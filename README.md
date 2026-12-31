@@ -1,43 +1,40 @@
 <div align="center">
 
-  <a href="https://github.com/MiForge/MiTool"><img src="https://img.shields.io/badge/MiTool-%23FF6900?style=flat&logo=xiaomi&logoColor=white" alt="MiTool" style="width: 200px; vertical-align: middle;" /></a><br>
+<a href="https://github.com/MiForge/MiTool/releases/latest">
+  <img src="https://img.shields.io/badge/MiTool-%23FF6900?style=flat&logo=xiaomi&logoColor=white" alt="MiTool" width="200"/>
+</a>
 
+---
 
-  Windows, macOS, Linux, and Termux.
+[![Version](https://img.shields.io/pypi/v/pymitool?label=Version&labelColor=black&color=brightgreen)](https://pypi.org/project/pymitool/)
+[![Python](https://img.shields.io/pypi/pyversions/pymitool?label=Python&labelColor=black)](https://pypi.org/project/pymitool/)
+[![Changelog](https://img.shields.io/badge/Changelog-blue?style=flat&logoColor=white)](CHANGELOG.md)
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](./LICENSE)
 
-  [![Version](https://img.shields.io/pypi/v/pymitool?label=Version&labelColor=black&color=brightgreen)](https://pypi.org/project/pymitool/)
-  [![Changelog](https://img.shields.io/badge/Changelog-blue?style=flat)](CHANGELOG.md)
-  [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](./LICENSE)
-  ___
+**Windows, macOS, Linux, and Termux.**
 
 </div>
 
-___
+---
 
-### Requirements
-
-Python >=3.9
-
-___
-
-### Install
+## Install
 
 ```bash
 pip install pymitool
 ```
 
-### Usage
+See the [Installation Guide](INSTALL.md) for detailed instructions.
+
+## Usage
 
 ```bash
 mitool
 ```
 
-## Notes
-
-On Termux (without root) you'll need the [Termux:API](https://github.com/termux/termux-api/releases/latest) app installed.
-
-### Quick Installation (for Termux):
-
-```sh
-curl -sS https://raw.githubusercontent.com/MiForge/MiTool/main/install.sh | bash
-```
+| Operation | Tool |
+|---|---|
+| Unlock Bootloader | [MiUnlockTool](https://github.com/MiForge/MiUnlockTool) |
+| Flash Fastboot ROM.tgz | [MiFlash](https://github.com/MiForge/MiFlash) |
+| Mi Assistant | [MiAssistantTool](https://github.com/MiForge/MiAssistantTool) |
+| Firmware Content Extractor | [fcetool](https://github.com/fcetool) |
+| Mi Community | [MiCommunityTool](https://github.com/MiForge/MiCommunityTool) |
